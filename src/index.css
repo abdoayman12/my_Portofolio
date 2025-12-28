@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+    /* Primary Colors */
+    --primary-dark: #2c3e50;
+    --primary-color: #34495e;
+    --secondary-color: #7f8c8d;
+
+    /* Accent Colors */
+    --accent-color: #f1c40f;
+    --accent-light: #f7dc6f;
+
+    /* Text Colors */
+    --text-primary: #ecf0f1;
+    --text-secondary: #bdc3c7;
+
+    /* Background Colors */
+    --bg-dark: #1a252f;
+    --bg-light: #ecf0f1;
+    --bg-linear: linear-gradient(
+        135deg,
+        var(--primary-dark) 60%,
+        var(--primary-color) 70%
+    );
+
+    /* Additional */
+    --shadow: rgba(0, 0, 0, 0.1);
+    --border: #ddd;
+}
+html {
+    scroll-behavior: smooth;
+}
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    position: relative;
+    min-height: 100vh;
+    background-color: var(--primary-color);
+    background-image: url(/src/img/bg-texture.png);
+    background-position: center;
+    font-family: "Poppins", sans-serif;
+}
+.container {
+    width: 90%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+span {
+    color: var(--accent-color);
+}
+.btn_prime {
+    background-color: var(--accent-color);
+    text-transform: uppercase;
+    padding: 0.7rem 1.3rem;
+    border-radius: 6px;
+    color: var(--bg-dark);
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s all ease;
+}
+p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+.btn_prime:hover {
+    scale: 1.05;
+    background-color: var(--accent-light);
+}
+.btn_sec {
+    background-color: transparent;
+    text-transform: uppercase;
+    border: 2px solid var(--accent-color);
+    padding: 0.7rem 1.3rem;
+    border-radius: 6px;
+    color: var(--accent-color);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s all ease;
+}
+.btn_sec:hover {
+    scale: 1.05;
+    background-color: var(--accent-color);
+    color: var(--bg-dark);
+}
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    scale: 1 !important;
+    background-color: var(--accent-color) !important;
+}
+img {
+    width: 100%;
+}
+.title {
+    color: var(--accent-color);
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 80px;
+    font-size: 45px;
+}
+.accent {
+    color: var(--accent-color);
+}
+.TOTop {
+    position: fixed;
+    right: -60px;
+    bottom: 15px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 22px;
+    color: var(--text-primary);
+    background-color: var(--accent-color);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 100;
+    transition: 0.3s ease-in-out;
+}
+.TOTop:hover {
+    scale: 1.1;
+}
+.TOTop.show {
+    right: 10px;
+}
+/* LanguageSwitcher.css */
+.language-switcher {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+.lang-btn:hover {
+    color: var(--text-primary);
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.lang-btn.active {
+    color: var(--accent-color);
+    background: rgba(241, 196, 15, 0.1);
+}
+
+.separator {
+    color: var(--text-secondary);
+    opacity: 0.5;
+}
+
+@media (max-width: 650px) {
+    .title {
+        font-size: 32px;
+        margin-bottom: 50px;
+    }
+}
+.accent_color {
+    color: var(--accent-color);
+}
+@media (max-width: 767px) {
+    .btn_prime,
+    .btn_sec {
+        padding: 0.5rem 1rem;
+        font-size: 14px;
+    }
+    .container {
+        width: 100%;
+    }
+}
+@media (max-width: 450px) {
+    .CallToAction .container .btns .btn_sec,
+    .CallToAction .container .btns .btn_prime {
+        font-size: 12px;
+    }
+}

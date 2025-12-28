@@ -1,0 +1,293 @@
+/* start hero projects */
+.ProjectsHero{
+    padding: 50px 10px;
+    min-height: 100vh;
+    text-align: center;
+}
+.ProjectsHero .container{
+    display: flex;
+    justify-content: center;
+    height: 100%;
+}
+.ProjectsHero .hero_content{
+    max-width: 800px;
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.ProjectsHero .hero_content h1{
+    font-size: 70px;
+    margin-bottom: 30px;
+}
+.ProjectsHero .hero_content p{
+    font-size: 17px;
+    width: 70%;
+    margin-bottom: 40px;
+}
+.ProjectsHero .hero_content .hero_stats{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 100px;
+}
+.ProjectsHero .hero_content .hero_stats .info_item{
+    width: 250px;
+    border: 1px solid var(--accent-color);
+    padding: 20px 15px;
+    border-radius: 5px;
+}
+.ProjectsHero .hero_content .hero_stats .info_item span{
+    display: block;
+    color: var(--text-primary);
+    text-transform: capitalize;
+}
+.ProjectsHero .hero_content .hero_stats .info_item span.num{
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+@media (max-width: 767px) {
+    .ProjectsHero .hero_content{
+        width: 90%;
+    }
+    .ProjectsHero .hero_content h1{
+        font-size: 50px;
+    }
+    .ProjectsHero .hero_content p{
+        width: 85%;
+    }
+}
+/* end hero projects */
+/* start all projects */
+.AllProjects{
+    padding: 50px 10px;
+}
+.AllProjects .container{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.AllProjects .btns{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    width: 20%;
+}
+.AllProjects .btns button{
+    background-color: transparent;
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    width: 220px;
+    padding: 15px 0;
+    font-size: 20px;
+    font-weight: bold;
+    outline: none;
+    border-radius: 6px;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.AllProjects .btns button:hover,
+.AllProjects .btns button.active{
+    background-color: var(--accent-color);
+    color: var(--text-primary);
+}
+.AllProjects .projectsItem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 68%;
+}
+.AllProjects .container .card{
+    width: 350px;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 7px 8px #00000033;
+    background-color: var(--bg-light);
+}
+.AllProjects .container .card img{
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+.AllProjects .container .card h4{
+    color: var(--primary-dark);
+    text-transform: capitalize;
+    font-size: 22px;
+    margin-bottom: 10px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.AllProjects .container .card p{
+    font-size: 16px;
+    color: #444;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.AllProjects .container .card .btn{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.AllProjects .container .card .btn .icons_btns{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.AllProjects .container .card .btn .icons_btns .icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--accent-color);
+    color: var(--primary-dark);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+.AllProjects .container .card .btn .viewModal{
+    padding: .5rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.AllProjects .container .card .btn button{
+    padding: .5rem 1rem;
+}
+@media (max-width: 850px) {
+    .AllProjects .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .AllProjects .btns,
+    .AllProjects .projectsItem{
+        width: 100%;
+    }
+    .AllProjects .btns{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .AllProjects .btns button{
+        width: 170px;
+        font-size: 15px;
+    }
+    .AllProjects .container .card{
+        width: 90%;
+    }
+}
+@media (max-width: 650px) {
+    .AllProjects .container .card{
+        width: 100%;
+    }
+}
+/* end all projects */
+/* start project modal */
+.project_modal{
+    min-height: 86.6vh;
+    padding: 80px 0;
+}
+.project_modal .container{
+    display: flex;
+    gap: 30px;
+}
+.project_modal .container .image{
+    width: 40%;
+    text-align: center;
+    border-radius: 10px;
+}
+.project_modal .container .image img{
+    max-width: 600px;
+    border-radius: 6px;
+}
+.project_modal .container .info{
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.project_modal .container .info .title_project{
+    text-transform: capitalize;
+    color: var(--accent-color);
+    font-size: 35px;
+}
+.project_modal .container .info .brief_dec{
+    font-size: 16px;
+    text-transform: capitalize;
+    color: var(--text-primary);
+    font-weight: normal;
+    line-height: 1.6;
+}
+.project_modal .container .info .brief_dec span{
+    font-size: 22px;
+    font-weight: bold;
+}
+.project_modal .container .info .features{
+    list-style: decimal;
+}
+.project_modal .container .info .features h3{
+    font-size: 25px;
+    color: var(--accent-color);
+}
+.project_modal .container .info .features li{
+    margin-left: 35px;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.project_modal .container .info .tech{
+    display: flex;
+    gap: 10px;
+}
+.project_modal .container .info .tech span{
+    text-transform: capitalize;
+    background-color: var(--bg-dark);
+    padding: 5px 8px;
+    border-radius: 6px;
+}
+.project_modal .container .info .links{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+@media (max-width: 1100px) {
+    .project_modal .container{
+        flex-direction: column;
+    }
+    .project_modal .container .image,
+    .project_modal .container .info{
+        width: 100%;
+    }
+    .project_modal .container .image{
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 650px) {
+    .project_modal .container .info .title_project{
+        font-size: 25px;
+    }
+    .project_modal .container .info .brief_dec{
+        font-size: 14px;
+    }
+    .project_modal .container .info .brief_dec span{
+        font-size: 18px;
+    }
+    .project_modal .container .info .features h3{
+        font-size: 20px;
+    }
+    .project_modal .container .info .features li{
+        font-size: 14px;
+    }
+}
+/* end project modal */
