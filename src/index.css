@@ -94,6 +94,9 @@ p {
     background-color: var(--accent-color);
     color: var(--bg-dark);
 }
+a.btn_sec{
+    padding: 0.4rem .9rem;
+}
 button:disabled {
     opacity: 0.6;
     cursor: not-allowed;

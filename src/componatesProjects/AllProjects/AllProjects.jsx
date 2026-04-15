@@ -10,7 +10,8 @@ function AllProjects() {
         { label: t("All projects"), id: "all"},
         { label: "HTML & CSS", id: "HC"},
         { label: "HTML & CSS & JS", id: "HCJ"},
-        { label: "react.js", id: "react"},
+        { label: "react / js", id: "react"},
+        { label: "react / ts", id: "react_ts"},
     ];
     const [btnFilter, setBtnFilter] = useState("all");
     return (

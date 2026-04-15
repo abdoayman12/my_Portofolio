@@ -12,8 +12,8 @@ function ContactMe() {
             id: 1,
             icon: <MdOutlineMail />,
             title: "Email",
-            info: "emanmohshehtta@gmail.com",
-            link: "mailto:emanmohshehtta@gmail.com",
+            info: "kmylbdallh13@gmail.com",
+            link: "mailto:kmylbdallh13@gmail.com",
         },
         {
             id: 2,

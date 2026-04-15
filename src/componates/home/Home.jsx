@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageAnimate from "../PageAnimate";
 import { useTranslation } from "react-i18next";
+import Abdullah_CV from '../../../src/img/Abdullah-CV.pdf'
 
 function Home() {
     const { t, i18n } = useTranslation('main/home');
@@ -29,6 +30,9 @@ function Home() {
                                 {t("contact me")}
                             </button>
                         </Link>
+                        <a href={Abdullah_CV} download className="btn_sec">
+                            {t("downlood CV")}
+                        </a>
                     </div>
                 </div>
             </section>

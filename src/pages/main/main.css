@@ -26,6 +26,12 @@
         font-size: 40px;
     }
 }
+@media (max-width: 400px) {
+    .home .container_home .btns_home {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
 /* end home */
 /* start about */
 .about{
@@ -109,6 +115,7 @@
     margin-bottom: 10px;
     display: -webkit-box;
     -webkit-line-clamp: 1;
+    line-clamp: 1;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
@@ -117,8 +124,10 @@
     color: #444;
     display: -webkit-box;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+    margin-bottom: 15px;
 }
 .projects .container .card .btn{
     width: 100%;
@@ -184,7 +193,7 @@
 }
 .skills .container .skill img{
     width: 80px;
-    margin-right: 10px;
+    margin: 0 10px;
 }
 .skills .container .skill h3{
     color: var(--text-primary);

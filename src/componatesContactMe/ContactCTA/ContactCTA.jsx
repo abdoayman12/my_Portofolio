@@ -15,7 +15,7 @@ const ContactCTA = () => {
                     </p>
                     <div className="cta_btns">
                         <a
-                            href="mailto:emanmohshehtta@gmail.com"
+                            href="mailto:kmylbdallh13@gmail.com"
                             className="btn_prime"
                         >
                             <FaEnvelope />

@@ -14,7 +14,7 @@ function ProjectsHero() {
                         </p>
                         <div className="hero_stats">
                             <div className="info_item">
-                                <span className="num">{t("10+")}</span>
+                                <span className="num">{t("15+")}</span>
                                 <span className="text">{t("completed project")}</span>
                             </div>
                             <div className="info_item">
@@ -22,7 +22,7 @@ function ProjectsHero() {
                                 <span className="text">{t("personal satisfaction")}</span>
                             </div>
                             <div className="info_item">
-                                <span className="num">{t("4")}</span>
+                                <span className="num">{t("6")}</span>
                                 <span className="text">{t("key technologies")}</span>
                             </div>
                         </div>
